@@ -1,0 +1,54 @@
+{
+  "ARP + Command Injection_1200": {
+    "timing_and_sequence": {
+      "precision": 0.8339773375723486,
+      "recall": 0.9961279433959203,
+      "f1": 0.9078692234309252,
+      "false_alarm_rate": 0.08565504420982388,
+      "attack_rows": 308105,
+      "rows": 1021408
+    },
+    "with_command_values": {
+      "precision": 0.8535578206562008,
+      "recall": 0.998286298502134,
+      "f1": 0.920266526242722,
+      "false_alarm_rate": 0.07397978138322704,
+      "attack_rows": 308105,
+      "rows": 1021408
+    },
+    "arp_spoof_rule": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_alarm_rate": 0.0,
+      "attack_rows": 33265,
+      "rows": 35457
+    }
+  },
+  "Command Injection_1200": {
+    "timing_and_sequence": {
+      "precision": 0.7668208290510449,
+      "recall": 0.8673870080214939,
+      "f1": 0.814009588634256,
+      "false_alarm_rate": 0.05913570557690581,
+      "attack_rows": 154834,
+      "rows": 845432
+    },
+    "with_command_values": {
+      "precision": 0.830705981950677,
+      "recall": 0.9696255344433393,
+      "f1": 0.8948060114256424,
+      "false_alarm_rate": 0.04430363250400378,
+      "attack_rows": 154834,
+      "rows": 845432
+    },
+    "arp_spoof_rule": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_alarm_rate": 0.0,
+      "attack_rows": 0,
+      "rows": 4341
+    }
+  }
+}

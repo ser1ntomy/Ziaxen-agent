@@ -1,0 +1,78 @@
+{
+  "trained_on": "normal runs only, seeds 1-2",
+  "false_alarm_rate": 0.058036633052068326,
+  "false_warnings_per_hour": 70.38485285038074,
+  "attack_time_flagged": 0.7630910015251652,
+  "runs_flagged": 83,
+  "attack_runs": 99,
+  "per_attack": {
+    "01_noise": {
+      "runs": "9/9",
+      "time": 0.95
+    },
+    "02_bias_drift": {
+      "runs": "3/9",
+      "time": 0.11
+    },
+    "03_jump": {
+      "runs": "2/9",
+      "time": 0.0
+    },
+    "04_freeze": {
+      "runs": "3/3",
+      "time": 0.95
+    },
+    "05_replay": {
+      "runs": "3/3",
+      "time": 0.96
+    },
+    "06_false_contact": {
+      "runs": "3/3",
+      "time": 0.96
+    },
+    "07_missed_contact": {
+      "runs": "0/3",
+      "time": 0.0
+    },
+    "08_delay": {
+      "runs": "9/9",
+      "time": 0.95
+    },
+    "09_drop": {
+      "runs": "9/9",
+      "time": 0.94
+    },
+    "10_duplicate": {
+      "runs": "9/9",
+      "time": 0.93
+    },
+    "11_clock_skew": {
+      "runs": "9/9",
+      "time": 0.96
+    },
+    "12_flood": {
+      "runs": "9/9",
+      "time": 0.95
+    },
+    "13_spoof": {
+      "runs": "3/3",
+      "time": 1.0
+    },
+    "14_unauthorized_node": {
+      "runs": "3/3",
+      "time": 0.99
+    },
+    "15_unauthorized_subscription": {
+      "runs": "3/3",
+      "time": 0.99
+    },
+    "16_param_tamper": {
+      "runs": "3/3",
+      "time": 1.0
+    },
+    "17_service_abuse": {
+      "runs": "3/3",
+      "time": 0.99
+    }
+  }
+}

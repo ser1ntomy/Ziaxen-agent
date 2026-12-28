@@ -1,0 +1,56 @@
+{
+  "validation_fixed_threshold": {
+    "precision": 0.7938342967244701,
+    "recall": 0.09556947344003712,
+    "false_alarm_rate": 0.0485921889191644,
+    "windows": 6513,
+    "normal_windows": 2202,
+    "episodes": 164,
+    "episodes_detected": 54,
+    "median_latency_s": 19.641252517700195
+  },
+  "validation_q_learning": {
+    "precision": 0.8232514177693762,
+    "recall": 0.6061238691718859,
+    "false_alarm_rate": 0.2547683923705722,
+    "windows": 6513,
+    "normal_windows": 2202,
+    "episodes": 164,
+    "episodes_detected": 159,
+    "median_latency_s": 13.873686075210571
+  },
+  "window_s": 10.0,
+  "test": "separate 1200 s recordings",
+  "fixed_threshold": {
+    "share": 0.46,
+    "precision": 0.8726851851851852,
+    "recall": 0.11264940239043825,
+    "false_alarm_rate": 0.04741379310344827,
+    "windows": 13520,
+    "normal_windows": 3480,
+    "episodes": 222,
+    "episodes_detected": 81,
+    "median_latency_s": 14.251362085342407
+  },
+  "q_learning": {
+    "precision": 0.8886624945422792,
+    "recall": 0.6081673306772908,
+    "false_alarm_rate": 0.21982758620689655,
+    "windows": 13520,
+    "normal_windows": 3480,
+    "episodes": 222,
+    "episodes_detected": 217,
+    "median_latency_s": 14.78600001335144
+  },
+  "isolation_forest_alone": {
+    "precision": 0.8500772797527048,
+    "recall": 0.054780876494023904,
+    "false_alarm_rate": 0.027873563218390806,
+    "windows": 13520,
+    "normal_windows": 3480,
+    "episodes": 222,
+    "episodes_detected": 78,
+    "median_latency_s": 23.37560498714447
+  },
+  "q_states_learned": 60
+}

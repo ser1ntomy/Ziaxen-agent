@@ -1,0 +1,157 @@
+{
+  "persist_k_of_3": 1,
+  "train_false_episodes_per_hour": 43.357867105872664,
+  "test_recall": 0.7468225724453482,
+  "test_false_episodes_per_hour": 42.23091171022844,
+  "test_runs_detected": 92,
+  "data": "Isaac Sim (simulated)",
+  "train_seeds": [
+    1,
+    2
+  ],
+  "test_seed": 3,
+  "train_runs": 204,
+  "test_runs": 102,
+  "threshold": 0.8214375871841211,
+  "false_alarm_rate": {
+    "threshold": 0.010701790491870755,
+    "q_learning": 0.020683268162173286
+  },
+  "per_attack": {
+    "01_noise": {
+      "runs": 9,
+      "runs_detected": 9,
+      "windows_caught": 0.9740740740740741,
+      "named_correctly": 0.9833333333333333,
+      "median_delay_s": 0.5
+    },
+    "02_bias_drift": {
+      "runs": 9,
+      "runs_detected": 7,
+      "windows_caught": 0.34074074074074073,
+      "named_correctly": 0.7203703703703703,
+      "median_delay_s": 4.0
+    },
+    "03_jump": {
+      "runs": 9,
+      "runs_detected": 9,
+      "windows_caught": 0.2074074074074074,
+      "named_correctly": 0.31851851851851853,
+      "median_delay_s": 0.5
+    },
+    "04_freeze": {
+      "runs": 3,
+      "runs_detected": 3,
+      "windows_caught": 0.9666666666666667,
+      "named_correctly": 0.9722222222222222,
+      "median_delay_s": 1.0
+    },
+    "05_replay": {
+      "runs": 3,
+      "runs_detected": 3,
+      "windows_caught": 0.9666666666666667,
+      "named_correctly": 0.9722222222222222,
+      "median_delay_s": 1.0
+    },
+    "06_false_contact": {
+      "runs": 3,
+      "runs_detected": 3,
+      "windows_caught": 0.3055555555555556,
+      "named_correctly": 0.9888888888888889,
+      "median_delay_s": 1.5
+    },
+    "07_missed_contact": {
+      "runs": 3,
+      "runs_detected": 0,
+      "windows_caught": 0.0,
+      "named_correctly": 0.0,
+      "median_delay_s": null
+    },
+    "08_delay": {
+      "runs": 9,
+      "runs_detected": 9,
+      "windows_caught": 0.9592592592592593,
+      "named_correctly": 0.9814814814814815,
+      "median_delay_s": 1.0
+    },
+    "09_drop": {
+      "runs": 9,
+      "runs_detected": 8,
+      "windows_caught": 0.7851851851851852,
+      "named_correctly": 0.9722222222222222,
+      "median_delay_s": 0.5
+    },
+    "10_duplicate": {
+      "runs": 9,
+      "runs_detected": 9,
+      "windows_caught": 0.924074074074074,
+      "named_correctly": 0.924074074074074,
+      "median_delay_s": 0.5
+    },
+    "11_clock_skew": {
+      "runs": 9,
+      "runs_detected": 9,
+      "windows_caught": 0.9592592592592593,
+      "named_correctly": 0.975925925925926,
+      "median_delay_s": 1.0
+    },
+    "12_flood": {
+      "runs": 9,
+      "runs_detected": 9,
+      "windows_caught": 0.975925925925926,
+      "named_correctly": 0.8814814814814815,
+      "median_delay_s": 0.5
+    },
+    "13_spoof": {
+      "runs": 3,
+      "runs_detected": 3,
+      "windows_caught": 1.0,
+      "named_correctly": 1.0,
+      "median_delay_s": 0.0
+    },
+    "14_unauthorized_node": {
+      "runs": 3,
+      "runs_detected": 3,
+      "windows_caught": 0.41954022988505746,
+      "named_correctly": 0.9885057471264368,
+      "median_delay_s": 0.0
+    },
+    "15_unauthorized_subscription": {
+      "runs": 3,
+      "runs_detected": 2,
+      "windows_caught": 0.6609195402298851,
+      "named_correctly": 1.0,
+      "median_delay_s": 0.0
+    },
+    "16_param_tamper": {
+      "runs": 3,
+      "runs_detected": 3,
+      "windows_caught": 0.9942196531791907,
+      "named_correctly": 1.0,
+      "median_delay_s": 0.0
+    },
+    "17_service_abuse": {
+      "runs": 3,
+      "runs_detected": 3,
+      "windows_caught": 0.976878612716763,
+      "named_correctly": 0.9942196531791907,
+      "median_delay_s": 0.0
+    }
+  },
+  "overall": {
+    "threshold": {
+      "recall": 0.7381799694966955,
+      "false_alarm_rate": 0.010290183165260341,
+      "false_alarm_episodes_per_hour": 40.008232146532144,
+      "runs_detected": 92,
+      "attack_runs": 99
+    },
+    "q_learning": {
+      "recall": 0.7381799694966955,
+      "false_alarm_rate": 0.010393084996912945,
+      "false_alarm_episodes_per_hour": 40.008232146532144,
+      "runs_detected": 92,
+      "attack_runs": 99
+    }
+  }
+}

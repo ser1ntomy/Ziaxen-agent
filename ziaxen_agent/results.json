@@ -1,0 +1,72 @@
+{
+  "sensor": {
+    "threshold": 0.99883,
+    "false_alarm_rate": 0.0,
+    "faults": {
+      "noise": {
+        "detected": 0.8022222222222222,
+        "named_correctly": 0.9933333333333333
+      },
+      "drift": {
+        "detected": 0.5022222222222222,
+        "named_correctly": 0.9844444444444445
+      },
+      "jump": {
+        "detected": 0.8444444444444444,
+        "named_correctly": 1.0
+      },
+      "freeze": {
+        "detected": 1.0,
+        "named_correctly": 1.0
+      },
+      "replay": {
+        "detected": 0.9733333333333334,
+        "named_correctly": 0.9844444444444445
+      }
+    }
+  },
+  "can": {
+    "known_attacks": {
+      "DoS": {
+        "flagged": 1.0,
+        "distinct_frames_in_data": 1
+      },
+      "Fuzzy": {
+        "flagged": 0.9998666666666667,
+        "distinct_frames_in_data": 50000
+      },
+      "Gear_Spoofing": {
+        "flagged": 1.0,
+        "distinct_frames_in_data": 1
+      },
+      "Normal": {
+        "flagged": 0.0001,
+        "distinct_frames_in_data": 25405
+      },
+      "RPM_Spoofing": {
+        "flagged": 1.0,
+        "distinct_frames_in_data": 1
+      }
+    },
+    "never_seen_attack": {
+      "DoS": {
+        "random_forest": 0.0,
+        "normal_whitelist": 1.0
+      },
+      "Fuzzy": {
+        "random_forest": 0.00013333333333333334,
+        "normal_whitelist": 1.0
+      },
+      "Gear_Spoofing": {
+        "random_forest": 0.0,
+        "normal_whitelist": 1.0
+      },
+      "RPM_Spoofing": {
+        "random_forest": 1.0,
+        "normal_whitelist": 1.0
+      }
+    },
+    "whitelist_false_alarm_rate": 3.3333333333333335e-05,
+    "whitelist_min_bytes_out": 2
+  }
+}
